@@ -1,0 +1,1 @@
+https://www.mathworks.com/matlabcentral/answers/120098-how-to-read-dicom-rt-structure?requestedDomain=www.mathworks.com
